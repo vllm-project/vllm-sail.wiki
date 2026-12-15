@@ -1,6 +1,6 @@
 # vLLM SAIL
 
-## Generated References
+## Generated References from main
 
-- [PPU Recipe CI Matrix](PPU-Recipe-CI-Matrix)
+- [PPU Model Recipe CI Matrix](PPU-Recipe-CI-Matrix)
 - [Runtime Environment Variables](Runtime-Environment-Variables)
